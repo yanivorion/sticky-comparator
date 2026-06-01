@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Logs and pid files from the scanner
+scanner/*.log
+scanner/*.pid
+
+# OS / editor cruft
+.DS_Store
+*.swp
+.vscode/
+.idea/
+
+# Local-only Claude state (any depth)
+**/.claude/launch.json
+
+# Unrelated scratch files
+scanner/shoot.js
