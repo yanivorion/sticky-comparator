@@ -716,6 +716,18 @@ function Component({ config = {} }) {
     return scanMarkFor(templateId, side);
   };
 
+  // Compact dropdown prefix showing sticky status for a template.
+  // 🟢 = yes, ⚪ = no, ❓ = unknown. First slot = desktop, second = mobile.
+  // Appends ★ when the user has overridden either side.
+  const stickyPrefix = (templateId) => {
+    const d = effectiveMark(templateId, 'desktop');
+    const m = effectiveMark(templateId, 'mobile');
+    const dot = (v) => v === 'yes' ? '🟢' : v === 'no' ? '⚪' : '❓';
+    const ov = stickyChecks[templateId] || {};
+    const overridden = (ov.desktop === 'yes' || ov.desktop === 'no' || ov.mobile === 'yes' || ov.mobile === 'no');
+    return `${dot(d)}${dot(m)}${overridden ? '★' : ' '}`;
+  };
+
   // Cycle the USER OVERRIDE. Order: (use scan) -> yes -> no -> (use scan again).
   const cycleStickyCheck = (templateId, side) => {
     if (!templateId) return;
@@ -1940,9 +1952,9 @@ function Component({ config = {} }) {
                     fontWeight: 500
                   }}
                 >
-                  <option value="">Choose a template to compare desktop ↔ mobile...</option>
+                  <option value="">Choose a template to compare desktop ↔ mobile...   (🟢 sticky · ⚪ no sticky · ❓ unknown · ★ override)</option>
                   {WIX_TEMPLATES.map(tpl => (
-                    <option key={tpl.id} value={tpl.id}>{tpl.name}</option>
+                    <option key={tpl.id} value={tpl.id}>{stickyPrefix(tpl.id)} {tpl.name}</option>
                   ))}
                 </select>
                 <span style={{ fontSize: fontSize - 1, color: accentColor, fontWeight: 700, padding: '6px 12px', backgroundColor: `${accentColor}15`, borderRadius: 8, whiteSpace: 'nowrap' }}>
@@ -2053,10 +2065,9 @@ function Component({ config = {} }) {
                 >
                   <option value="">Select test site...</option>
                   {testWebsitesDesigner.map(site => {
-                    const isPaired = hasAlgorithmMatch(site.id);
                     return (
                       <option key={site.id} value={site.id}>
-                        {isPaired ? '🔗 ' : '○ '}{getWebsiteName(site, 'designer')}
+                        {stickyPrefix(site.id)} {getWebsiteName(site, 'designer')}
                       </option>
                     );
                   })}
@@ -2093,10 +2104,9 @@ function Component({ config = {} }) {
                 >
                   <option value="">Select test site...</option>
                   {testWebsitesAlgorithm.map(site => {
-                    const isPaired = hasDesignerMatch(site.id);
                     return (
                       <option key={site.id} value={site.id}>
-                        {isPaired ? '🔗 ' : '○ '}{getWebsiteName(site, 'algorithm')}
+                        {stickyPrefix(site.id)} {getWebsiteName(site, 'algorithm')}
                       </option>
                     );
                   })}
