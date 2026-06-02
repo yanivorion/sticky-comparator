@@ -534,6 +534,70 @@ const WIX_TEMPLATES = [
 const TEST_WEBSITES_ALGORITHM_DEFAULT = WIX_TEMPLATES;
 const TEST_WEBSITES_DESIGNER_DEFAULT = WIX_TEMPLATES;
 
+
+// Generated from sticky-boxes-results.csv. Templates: 354. Box-container sticky outside header/footer: desktop 74, mobile 55.
+const SCAN_STICKY_BOX_MARKS = {
+  "3217":{d:"no",m:"no"},"3708":{d:"no",m:"yes"},"3609":{d:"no",m:"no"},"3718":{d:"yes",m:"yes"},"3739":{d:"yes",m:"yes"},"3301":{d:"no",m:"no"},
+  "3286":{d:"yes",m:"yes"},"3651":{d:"no",m:"no"},"3463":{d:"no",m:"no"},"3703":{d:"no",m:"no"},"3556":{d:"no",m:"no"},"3279":{d:"no",m:"no"},
+  "3614":{d:"no",m:"no"},"3280":{d:"no",m:"no"},"3625":{d:"no",m:"no"},"3291":{d:"no",m:"no"},"3299":{d:"no",m:"no"},"3638":{d:"no",m:"no"},
+  "3748":{d:"no",m:"no"},"3288":{d:"no",m:"no"},"3759":{d:"yes",m:"yes"},"3744":{d:"no",m:"yes"},"3791":{d:"yes",m:"yes"},"3761":{d:"no",m:"no"},
+  "3534":{d:"yes",m:"yes"},"3537":{d:"yes",m:"yes"},"3536":{d:"yes",m:"no"},"3533":{d:"no",m:"no"},"3535":{d:"no",m:"no"},"3538":{d:"yes",m:"yes"},
+  "3475":{d:"no",m:"no"},"3522":{d:"no",m:"no"},"3506":{d:"no",m:"no"},"3340":{d:"no",m:"no"},"3562":{d:"no",m:"no"},"3285":{d:"no",m:"no"},
+  "3419":{d:"no",m:"no"},"3778":{d:"yes",m:"no"},"3554":{d:"no",m:"no"},"3661":{d:"no",m:"no"},"3677":{d:"no",m:"no"},"3581":{d:"no",m:"no"},
+  "3451":{d:"no",m:"no"},"3348":{d:"no",m:"no"},"3517":{d:"no",m:"no"},"3465":{d:"no",m:"no"},"3596":{d:"no",m:"no"},"3666":{d:"no",m:"no"},
+  "3697":{d:"no",m:"no"},"3511":{d:"no",m:"no"},"3540":{d:"yes",m:"no"},"3485":{d:"yes",m:"no"},"3524":{d:"yes",m:"yes"},"3405":{d:"no",m:"no"},
+  "3296":{d:"no",m:"no"},"3330":{d:"no",m:"no"},"3305":{d:"no",m:"no"},"3684":{d:"yes",m:"yes"},"3383":{d:"no",m:"no"},"3518":{d:"yes",m:"no"},
+  "3679":{d:"no",m:"no"},"3567":{d:"no",m:"no"},"3646":{d:"no",m:"no"},"3406":{d:"yes",m:"yes"},"3656":{d:"no",m:"no"},"3545":{d:"yes",m:"yes"},
+  "3630":{d:"yes",m:"yes"},"3698":{d:"no",m:"no"},"3729":{d:"no",m:"no"},"3320":{d:"no",m:"no"},"3647":{d:"no",m:"no"},"3655":{d:"yes",m:"no"},
+  "3676":{d:"no",m:"no"},"3516":{d:"no",m:"no"},"3469":{d:"no",m:"no"},"3627":{d:"yes",m:"yes"},"3743":{d:"no",m:"no"},"3339":{d:"yes",m:"no"},
+  "3289":{d:"no",m:"no"},"3573":{d:"no",m:"no"},"3717":{d:"no",m:"no"},"3565":{d:"no",m:"no"},"3597":{d:"yes",m:"yes"},"3699":{d:"no",m:"no"},
+  "3577":{d:"no",m:"no"},"3758":{d:"no",m:"no"},"3601":{d:"no",m:"no"},"3491":{d:"no",m:"no"},"3314":{d:"no",m:"no"},"3704":{d:"no",m:"no"},
+  "3452":{d:"no",m:"no"},"3662":{d:"no",m:"no"},"3644":{d:"no",m:"no"},"3722":{d:"no",m:"no"},"3338":{d:"yes",m:"no"},"3303":{d:"yes",m:"yes"},
+  "3415":{d:"no",m:"no"},"3385":{d:"no",m:"no"},"3599":{d:"no",m:"no"},"3665":{d:"no",m:"no"},"3471":{d:"no",m:"no"},"3297":{d:"no",m:"no"},
+  "3464":{d:"no",m:"no"},"3730":{d:"no",m:"no"},"3652":{d:"yes",m:"yes"},"3488":{d:"no",m:"no"},"3763":{d:"yes",m:"no"},"3487":{d:"no",m:"no"},
+  "3715":{d:"no",m:"no"},"3753":{d:"no",m:"no"},"3649":{d:"yes",m:"yes"},"3741":{d:"no",m:"no"},"3723":{d:"no",m:"no"},"3343":{d:"no",m:"no"},
+  "3346":{d:"no",m:"no"},"3497":{d:"yes",m:"yes"},"3525":{d:"no",m:"no"},"3515":{d:"no",m:"no"},"3606":{d:"no",m:"no"},"3673":{d:"no",m:"no"},
+  "3642":{d:"no",m:"no"},"3726":{d:"no",m:"no"},"3611":{d:"yes",m:"no"},"3594":{d:"no",m:"no"},"3589":{d:"no",m:"no"},"3590":{d:"no",m:"no"},
+  "3294":{d:"yes",m:"yes"},"3672":{d:"no",m:"no"},"3724":{d:"yes",m:"yes"},"3631":{d:"no",m:"no"},"3572":{d:"yes",m:"no"},"3486":{d:"no",m:"no"},
+  "3695":{d:"no",m:"no"},"3328":{d:"no",m:"no"},"3500":{d:"no",m:"no"},"3624":{d:"no",m:"no"},"3542":{d:"no",m:"no"},"3574":{d:"no",m:"no"},
+  "3636":{d:"no",m:"no"},"3448":{d:"no",m:"no"},"3560":{d:"no",m:"no"},"3480":{d:"no",m:"no"},"3687":{d:"no",m:"no"},"3408":{d:"no",m:"no"},
+  "3593":{d:"no",m:"no"},"3650":{d:"no",m:"no"},"3333":{d:"no",m:"no"},"3580":{d:"no",m:"no"},"3691":{d:"no",m:"no"},"3719":{d:"no",m:"no"},
+  "3579":{d:"no",m:"no"},"3600":{d:"no",m:"no"},"3706":{d:"yes",m:"yes"},"3616":{d:"yes",m:"yes"},"3342":{d:"no",m:"no"},"3557":{d:"no",m:"no"},
+  "3734":{d:"yes",m:"no"},"3454":{d:"no",m:"no"},"3482":{d:"no",m:"no"},"3657":{d:"no",m:"no"},"3526":{d:"no",m:"no"},"3543":{d:"yes",m:"no"},
+  "3514":{d:"yes",m:"no"},"3750":{d:"no",m:"no"},"3639":{d:"no",m:"no"},"3462":{d:"no",m:"no"},"3721":{d:"yes",m:"no"},"3668":{d:"no",m:"no"},
+  "3712":{d:"no",m:"no"},"3690":{d:"yes",m:"yes"},"3495":{d:"no",m:"no"},"3490":{d:"no",m:"no"},"3532":{d:"no",m:"no"},"3501":{d:"no",m:"no"},
+  "3617":{d:"no",m:"no"},"3566":{d:"no",m:"no"},"3605":{d:"yes",m:"yes"},"3505":{d:"no",m:"no"},"3327":{d:"no",m:"no"},"3527":{d:"no",m:"no"},
+  "3696":{d:"yes",m:"yes"},"3458":{d:"no",m:"no"},"3591":{d:"no",m:"no"},"3489":{d:"no",m:"no"},"3736":{d:"no",m:"no"},"3335":{d:"no",m:"no"},
+  "3332":{d:"no",m:"no"},"3725":{d:"no",m:"no"},"3496":{d:"no",m:"no"},"3376":{d:"no",m:"no"},"3578":{d:"no",m:"no"},"3756":{d:"yes",m:"yes"},
+  "3513":{d:"no",m:"yes"},"3447":{d:"yes",m:"yes"},"3702":{d:"no",m:"no"},"3295":{d:"no",m:"no"},"3569":{d:"no",m:"no"},"3476":{d:"yes",m:"yes"},
+  "3503":{d:"no",m:"no"},"3568":{d:"no",m:"no"},"3499":{d:"no",m:"no"},"3705":{d:"no",m:"no"},"3583":{d:"no",m:"no"},"3575":{d:"no",m:"no"},
+  "3547":{d:"no",m:"no"},"3502":{d:"no",m:"no"},"3714":{d:"no",m:"no"},"3746":{d:"yes",m:"yes"},"3654":{d:"no",m:"no"},"3728":{d:"no",m:"no"},
+  "3629":{d:"no",m:"no"},"3664":{d:"yes",m:"yes"},"3570":{d:"no",m:"no"},"3498":{d:"yes",m:"yes"},"3481":{d:"no",m:"no"},"3282":{d:"no",m:"no"},
+  "3632":{d:"no",m:"no"},"3519":{d:"no",m:"no"},"3731":{d:"no",m:"no"},"3324":{d:"no",m:"no"},"3508":{d:"no",m:"no"},"3637":{d:"no",m:"no"},
+  "3512":{d:"no",m:"no"},"3541":{d:"yes",m:"no"},"3460":{d:"no",m:"no"},"3306":{d:"no",m:"no"},"3529":{d:"yes",m:"yes"},"3298":{d:"yes",m:"yes"},
+  "3607":{d:"no",m:"no"},"3504":{d:"no",m:"no"},"3520":{d:"no",m:"no"},"3484":{d:"no",m:"no"},"3633":{d:"no",m:"no"},"3347":{d:"no",m:"no"},
+  "3760":{d:"no",m:"no"},"3678":{d:"no",m:"no"},"3755":{d:"yes",m:"no"},"3711":{d:"no",m:"no"},"3521":{d:"no",m:"no"},"3754":{d:"no",m:"no"},
+  "3492":{d:"no",m:"no"},"3474":{d:"yes",m:"yes"},"3548":{d:"no",m:"no"},"3449":{d:"no",m:"no"},"3618":{d:"no",m:"yes"},"3336":{d:"no",m:"no"},
+  "3576":{d:"no",m:"no"},"3407":{d:"yes",m:"yes"},"3626":{d:"no",m:"no"},"3349":{d:"yes",m:"yes"},"3612":{d:"no",m:"no"},"3738":{d:"no",m:"no"},
+  "3682":{d:"yes",m:"yes"},"3561":{d:"no",m:"no"},"3720":{d:"no",m:"no"},"3329":{d:"yes",m:"no"},"3740":{d:"no",m:"no"},"3321":{d:"no",m:"no"},
+  "3546":{d:"no",m:"no"},"3472":{d:"no",m:"no"},"3523":{d:"no",m:"no"},"3685":{d:"no",m:"no"},"3564":{d:"no",m:"no"},"3372":{d:"yes",m:"yes"},
+  "3479":{d:"no",m:"no"},"3302":{d:"no",m:"no"},"3669":{d:"no",m:"no"},"3659":{d:"no",m:"no"},"3470":{d:"no",m:"no"},"3341":{d:"yes",m:"yes"},
+  "3277":{d:"no",m:"no"},"3619":{d:"no",m:"no"},"3549":{d:"no",m:"no"},"3478":{d:"no",m:"no"},"3559":{d:"yes",m:"yes"},"3667":{d:"no",m:"no"},
+  "3727":{d:"no",m:"no"},"3628":{d:"no",m:"no"},"3450":{d:"no",m:"no"},"3539":{d:"no",m:"no"},"3550":{d:"no",m:"no"},"3507":{d:"no",m:"no"},
+  "3732":{d:"no",m:"no"},"3733":{d:"yes",m:"yes"},"3634":{d:"no",m:"no"},"3553":{d:"no",m:"no"},"3420":{d:"no",m:"no"},"3737":{d:"no",m:"no"},
+  "3700":{d:"no",m:"no"},"3586":{d:"no",m:"no"},"3692":{d:"no",m:"no"},"3641":{d:"no",m:"no"},"3670":{d:"no",m:"no"},"3457":{d:"yes",m:"yes"},
+  "3671":{d:"no",m:"no"},"3653":{d:"no",m:"no"},"3287":{d:"yes",m:"yes"},"3688":{d:"no",m:"no"},"3430":{d:"no",m:"no"},"3544":{d:"no",m:"no"},
+  "3689":{d:"yes",m:"yes"},"3587":{d:"yes",m:"yes"},"3643":{d:"no",m:"no"},"3713":{d:"no",m:"no"},"3509":{d:"no",m:"no"},"3660":{d:"no",m:"no"},
+  "3663":{d:"no",m:"no"},"3681":{d:"yes",m:"yes"},"3747":{d:"no",m:"no"},"3752":{d:"no",m:"no"},"3735":{d:"no",m:"no"},"3334":{d:"no",m:"no"},
+  "3693":{d:"no",m:"no"},"3745":{d:"no",m:"no"},"3563":{d:"no",m:"no"},"3648":{d:"no",m:"no"},"3749":{d:"no",m:"no"},"3635":{d:"yes",m:"yes"},
+  "3552":{d:"no",m:"no"},"3675":{d:"yes",m:"no"},"3608":{d:"no",m:"no"},"3701":{d:"no",m:"no"},"3468":{d:"yes",m:"yes"},"3710":{d:"no",m:"no"},
+  "3645":{d:"no",m:"no"},"3694":{d:"yes",m:"no"},"3278":{d:"no",m:"no"},"3615":{d:"yes",m:"no"},"3742":{d:"no",m:"no"},"3658":{d:"yes",m:"no"},
+  "3384":{d:"yes",m:"yes"},"3455":{d:"no",m:"no"},"3276":{d:"no",m:"no"},"3531":{d:"no",m:"no"},"3325":{d:"no",m:"no"},"3762":{d:"no",m:"no"},
+  "3293":{d:"no",m:"no"},"3620":{d:"no",m:"no"},"3623":{d:"no",m:"no"},"3551":{d:"yes",m:"yes"},"3473":{d:"no",m:"no"},"3459":{d:"no",m:"no"},
+  "3751":{d:"no",m:"no"},"3477":{d:"no",m:"no"},"3603":{d:"yes",m:"no"},"3290":{d:"no",m:"no"},"3571":{d:"no",m:"no"},"3530":{d:"no",m:"no"},
+  "3613":{d:"no",m:"no"},"3344":{d:"no",m:"no"},"3686":{d:"no",m:"no"},"3602":{d:"no",m:"no"},"3272":{d:"no",m:"no"},"3598":{d:"no",m:"no"}
+};
+
 function Component({ config = {} }) {
   const leftLabel = config?.leftLabel || 'Desktop';
   const rightLabel = config?.rightLabel || 'Mobile';
@@ -636,7 +700,23 @@ function Component({ config = {} }) {
     } catch (e) {}
   }, []);
 
-  // Cycle a template's sticky check: unset -> yes -> no -> unset
+  // Scan-derived baseline for a template/side. Returns 'yes' | 'no' | null.
+  const scanMarkFor = (templateId, side) => {
+    const s = SCAN_STICKY_BOX_MARKS[templateId];
+    if (!s) return null;
+    const v = side === 'desktop' ? s.d : s.m;
+    return v || null;
+  };
+
+  // Effective mark = user override (if any) -> scan baseline.
+  const effectiveMark = (templateId, side) => {
+    if (!templateId) return null;
+    const ov = stickyChecks[templateId]?.[side];
+    if (ov === 'yes' || ov === 'no') return ov;
+    return scanMarkFor(templateId, side);
+  };
+
+  // Cycle the USER OVERRIDE. Order: (use scan) -> yes -> no -> (use scan again).
   const cycleStickyCheck = (templateId, side) => {
     if (!templateId) return;
     setStickyChecks(prev => {
@@ -650,34 +730,39 @@ function Component({ config = {} }) {
   };
 
   const exportStickyChecksCSV = () => {
-    const header = 'template_id,url,name,desktop_check,mobile_check\n';
+    const header = 'template_id,url,name,scan_desktop,scan_mobile,override_desktop,override_mobile,final_desktop,final_mobile\n';
     const lines = WIX_TEMPLATES.map(tpl => {
-      const c = stickyChecks[tpl.id] || {};
-      const d = c.desktop || '';
-      const m = c.mobile || '';
-      return `${tpl.id},"${tpl.url}","${(tpl.name || '').replace(/"/g, '""')}",${d},${m}`;
+      const sd = scanMarkFor(tpl.id, 'desktop') || '';
+      const sm = scanMarkFor(tpl.id, 'mobile') || '';
+      const ov = stickyChecks[tpl.id] || {};
+      const od = ov.desktop || '';
+      const om = ov.mobile || '';
+      const fd = effectiveMark(tpl.id, 'desktop') || '';
+      const fm = effectiveMark(tpl.id, 'mobile') || '';
+      return `${tpl.id},"${tpl.url}","${(tpl.name || '').replace(/"/g, '""')}",${sd},${sm},${od},${om},${fd},${fm}`;
     });
     const csv = header + lines.join('\n') + '\n';
     const blob = new Blob([csv], { type: 'text/csv' });
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
-    a.href = url; a.download = `sticky-manual-checks-${new Date().toISOString().slice(0, 10)}.csv`;
+    a.href = url; a.download = `sticky-marks-${new Date().toISOString().slice(0, 10)}.csv`;
     document.body.appendChild(a); a.click(); document.body.removeChild(a);
     URL.revokeObjectURL(url);
   };
 
-  // Aggregates for toolbar badge
+  // Aggregates across all templates using EFFECTIVE marks (scan + overrides).
   const stickyCheckStats = React.useMemo(() => {
-    let dYes = 0, dNo = 0, mYes = 0, mNo = 0, reviewed = 0;
-    for (const k of Object.keys(stickyChecks)) {
-      const c = stickyChecks[k] || {};
-      if (c.desktop === 'yes') dYes++;
-      else if (c.desktop === 'no') dNo++;
-      if (c.mobile === 'yes') mYes++;
-      else if (c.mobile === 'no') mNo++;
-      if (c.desktop || c.mobile) reviewed++;
+    let dYes = 0, dNo = 0, mYes = 0, mNo = 0, overridden = 0, both = 0;
+    for (const tpl of WIX_TEMPLATES) {
+      const ov = stickyChecks[tpl.id] || {};
+      if (ov.desktop || ov.mobile) overridden++;
+      const fd = (ov.desktop === 'yes' || ov.desktop === 'no') ? ov.desktop : scanMarkFor(tpl.id, 'desktop');
+      const fm = (ov.mobile === 'yes' || ov.mobile === 'no') ? ov.mobile : scanMarkFor(tpl.id, 'mobile');
+      if (fd === 'yes') dYes++; else if (fd === 'no') dNo++;
+      if (fm === 'yes') mYes++; else if (fm === 'no') mNo++;
+      if (fd === 'yes' && fm === 'yes') both++;
     }
-    return { dYes, dNo, mYes, mNo, reviewed };
+    return { dYes, dNo, mYes, mNo, overridden, both, total: WIX_TEMPLATES.length };
   }, [stickyChecks]);
 
   // Cmd/Ctrl key to enable annotation mode
@@ -1625,26 +1710,35 @@ function Component({ config = {} }) {
           <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
             {(() => {
               const sideKey = isLeft ? 'desktop' : 'mobile';
-              const mark = selectedTemplate ? (stickyChecks[selectedTemplate]?.[sideKey] ?? null) : null;
+              const override = selectedTemplate ? (stickyChecks[selectedTemplate]?.[sideKey] ?? null) : null;
+              const scan = selectedTemplate ? scanMarkFor(selectedTemplate, sideKey) : null;
+              const eff = override === 'yes' || override === 'no' ? override : scan; // 'yes' | 'no' | null
+              const isOverride = override === 'yes' || override === 'no';
+              const isFromScan = !isOverride && (scan === 'yes' || scan === 'no');
               const disabled = !selectedTemplate;
-              const bg = mark === 'yes' ? '#10B981' : mark === 'no' ? '#EF4444' : panelBackgroundColor;
-              const fg = (mark === 'yes' || mark === 'no') ? '#fff' : secondaryTextColor;
-              const bd = mark === 'yes' ? '#10B981' : mark === 'no' ? '#EF4444' : borderColor;
-              const labelText = mark === 'yes' ? 'Sticky: YES' : mark === 'no' ? 'Sticky: NO' : 'Sticky: ?';
+              // Filled green/red when overridden; outlined (white bg, colored border) when value comes from scan
+              const yesFill = '#10B981', noFill = '#EF4444';
+              const baseColor = eff === 'yes' ? yesFill : eff === 'no' ? noFill : null;
+              const bg = isOverride ? baseColor : panelBackgroundColor;
+              const fg = isOverride ? '#fff' : (baseColor || secondaryTextColor);
+              const bd = baseColor || borderColor;
+              const labelText = eff === 'yes' ? 'Sticky: YES' : eff === 'no' ? 'Sticky: NO' : 'Sticky: ?';
+              const sourceLabel = isOverride ? 'override' : (isFromScan ? 'auto-scan' : 'no data');
               const title = disabled
                 ? 'Select a template first'
-                : 'Click to cycle: unset → YES → NO → unset';
+                : `Source: ${sourceLabel}. Click to cycle override: scan → YES → NO → scan`;
               return (
                 <button
                   onClick={() => cycleStickyCheck(selectedTemplate, sideKey)}
                   disabled={disabled}
                   title={title}
-                  style={{ display: 'flex', alignItems: 'center', gap: 6, padding: '6px 12px', fontSize: fontSize - 1, fontWeight: 600, color: fg, backgroundColor: bg, border: `1.5px solid ${bd}`, borderRadius: 999, cursor: disabled ? 'not-allowed' : 'pointer', opacity: disabled ? 0.45 : 1, transition: 'all 120ms ease' }}
+                  style={{ display: 'flex', alignItems: 'center', gap: 6, padding: '6px 12px', fontSize: fontSize - 1, fontWeight: 600, color: fg, backgroundColor: bg, border: `1.5px ${isFromScan ? 'dashed' : 'solid'} ${bd}`, borderRadius: 999, cursor: disabled ? 'not-allowed' : 'pointer', opacity: disabled ? 0.45 : 1, transition: 'all 120ms ease' }}
                 >
-                  {mark === 'yes' && <Icons.Check size={14} />}
-                  {mark === 'no' && <Icons.X size={14} />}
-                  {!mark && <span style={{ width: 14, textAlign: 'center', fontWeight: 700 }}>?</span>}
+                  {eff === 'yes' && <Icons.Check size={14} />}
+                  {eff === 'no' && <Icons.X size={14} />}
+                  {!eff && <span style={{ width: 14, textAlign: 'center', fontWeight: 700 }}>?</span>}
                   <span>{labelText}</span>
+                  {isFromScan && <span style={{ fontSize: fontSize - 3, fontWeight: 500, opacity: 0.65, marginLeft: 2 }}>· auto</span>}
                 </button>
               );
             })()}
@@ -1791,10 +1885,10 @@ function Component({ config = {} }) {
             <button className={`toolbar-btn ${showWebsiteManager ? 'active' : ''}`} onClick={() => setShowWebsiteManager(!showWebsiteManager)} style={{ width: 48, height: 48, display: 'flex', alignItems: 'center', justifyContent: 'center', backgroundColor: showWebsiteManager ? accentColor : panelBackgroundColor, color: showWebsiteManager ? '#fff' : secondaryTextColor, border: `1px solid ${showWebsiteManager ? accentColor : borderColor}`, borderRadius: 12, cursor: 'pointer' }} title="Manage test websites"><Icons.Settings size={22} /></button>
             <button className="toolbar-btn" onClick={() => setShowSessionPanel(!showSessionPanel)} style={{ width: 48, height: 48, display: 'flex', alignItems: 'center', justifyContent: 'center', backgroundColor: showSessionPanel ? accentColor : panelBackgroundColor, color: showSessionPanel ? '#fff' : secondaryTextColor, border: `1px solid ${showSessionPanel ? accentColor : borderColor}`, borderRadius: 12, cursor: 'pointer' }} title="Sessions"><Icons.Save size={22} /></button>
             <button className="toolbar-btn" onClick={exportToCSV} style={{ width: 48, height: 48, display: 'flex', alignItems: 'center', justifyContent: 'center', backgroundColor: panelBackgroundColor, color: secondaryTextColor, border: `1px solid ${borderColor}`, borderRadius: 12, cursor: 'pointer' }} title="Export annotations to CSV"><Icons.FileText size={22} /></button>
-            <button className="toolbar-btn" onClick={exportStickyChecksCSV} style={{ position: 'relative', width: 48, height: 48, display: 'flex', alignItems: 'center', justifyContent: 'center', backgroundColor: panelBackgroundColor, color: secondaryTextColor, border: `1px solid ${borderColor}`, borderRadius: 12, cursor: 'pointer' }} title={`Export manual sticky checks (CSV) · ${stickyCheckStats.reviewed} templates reviewed`}>
+            <button className="toolbar-btn" onClick={exportStickyChecksCSV} style={{ position: 'relative', width: 48, height: 48, display: 'flex', alignItems: 'center', justifyContent: 'center', backgroundColor: panelBackgroundColor, color: secondaryTextColor, border: `1px solid ${borderColor}`, borderRadius: 12, cursor: 'pointer' }} title={`Export sticky marks CSV · Desktop YES: ${stickyCheckStats.dYes}/${stickyCheckStats.total} · Mobile YES: ${stickyCheckStats.mYes}/${stickyCheckStats.total} · Both: ${stickyCheckStats.both} · Overrides: ${stickyCheckStats.overridden}`}>
               <Icons.Check size={22} />
-              {stickyCheckStats.reviewed > 0 && (
-                <span style={{ position: 'absolute', top: -6, right: -6, minWidth: 20, height: 20, padding: '0 6px', borderRadius: 999, backgroundColor: '#10B981', color: '#fff', fontSize: 11, fontWeight: 700, display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: '0 1px 4px rgba(0,0,0,0.2)' }}>{stickyCheckStats.reviewed}</span>
+              {stickyCheckStats.overridden > 0 && (
+                <span style={{ position: 'absolute', top: -6, right: -6, minWidth: 20, height: 20, padding: '0 6px', borderRadius: 999, backgroundColor: '#8B5CF6', color: '#fff', fontSize: 11, fontWeight: 700, display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: '0 1px 4px rgba(0,0,0,0.2)' }} title="Manual overrides on top of scan baseline">{stickyCheckStats.overridden}</span>
               )}
             </button>
             <button className="toolbar-btn" onClick={exportSession} style={{ width: 48, height: 48, display: 'flex', alignItems: 'center', justifyContent: 'center', backgroundColor: panelBackgroundColor, color: secondaryTextColor, border: `1px solid ${borderColor}`, borderRadius: 12, cursor: 'pointer' }} title="Export session (JSON)"><Icons.Download size={22} /></button>
@@ -1854,14 +1948,31 @@ function Component({ config = {} }) {
                 <span style={{ fontSize: fontSize - 1, color: accentColor, fontWeight: 700, padding: '6px 12px', backgroundColor: `${accentColor}15`, borderRadius: 8, whiteSpace: 'nowrap' }}>
                   {WIX_TEMPLATES.length} templates
                 </span>
+                <span style={{ fontSize: fontSize - 2, color: secondaryTextColor, fontWeight: 500, padding: '4px 10px', backgroundColor, borderRadius: 8, whiteSpace: 'nowrap', display: 'flex', alignItems: 'center', gap: 6 }} title="Auto-detected sticky box-containers (scan baseline). Click chips to override.">
+                  <Icons.Monitor size={11} /> {stickyCheckStats.dYes}
+                  <span style={{ opacity: 0.45 }}>/</span>
+                  <Icons.Smartphone size={11} /> {stickyCheckStats.mYes}
+                  <span style={{ opacity: 0.55, marginLeft: 4 }}>· both {stickyCheckStats.both}</span>
+                  {stickyCheckStats.overridden > 0 && <span style={{ color: '#8B5CF6', fontWeight: 700, marginLeft: 4 }}>· {stickyCheckStats.overridden} overrides</span>}
+                </span>
               </div>
-              {selectedTemplateName && (
-                <div style={{ marginTop: 8, paddingLeft: 28, fontSize: fontSize - 1, color: secondaryTextColor, display: 'flex', alignItems: 'center', gap: 12 }}>
-                  <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}><Icons.Monitor size={12} /> Left = Desktop ({desktopPreviewWidth}px)</span>
-                  <span style={{ opacity: 0.5 }}>·</span>
-                  <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}><Icons.Smartphone size={12} /> Right = Mobile ({previewWidth}px)</span>
-                </div>
-              )}
+              {selectedTemplateName && (() => {
+                const dEff = effectiveMark(selectedTemplate, 'desktop');
+                const mEff = effectiveMark(selectedTemplate, 'mobile');
+                const dOv = stickyChecks[selectedTemplate]?.desktop;
+                const mOv = stickyChecks[selectedTemplate]?.mobile;
+                const dIsOv = dOv === 'yes' || dOv === 'no';
+                const mIsOv = mOv === 'yes' || mOv === 'no';
+                const dot = (v, isOv) => v === 'yes' ? (isOv ? '✓ YES' : '✓ yes (auto)') : v === 'no' ? (isOv ? '✗ NO' : '✗ no (auto)') : '? unknown';
+                const color = (v) => v === 'yes' ? '#10B981' : v === 'no' ? '#EF4444' : secondaryTextColor;
+                return (
+                  <div style={{ marginTop: 8, paddingLeft: 28, fontSize: fontSize - 1, color: secondaryTextColor, display: 'flex', alignItems: 'center', gap: 12, flexWrap: 'wrap' }}>
+                    <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}><Icons.Monitor size={12} /> Desktop ({desktopPreviewWidth}px): <strong style={{ color: color(dEff), fontWeight: 700 }}>{dot(dEff, dIsOv)}</strong></span>
+                    <span style={{ opacity: 0.5 }}>·</span>
+                    <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}><Icons.Smartphone size={12} /> Mobile ({previewWidth}px): <strong style={{ color: color(mEff), fontWeight: 700 }}>{dot(mEff, mIsOv)}</strong></span>
+                  </div>
+                );
+              })()}
             </div>
 
             {/* Matched Pairs Dropdown */}
